@@ -13,17 +13,17 @@ const timeline = [
   },
   {
     icon: Briefcase,
-    title: "4+ Years Industry", // Updated to 4+ years
+    title: "6+ Years Industry",
     subtitle: "UnitedHealth · Deloitte · KPMG",
-    period: "2021 - 2024",
+    period: "2020 - 2024",
     description: "Backend, Platform, and Data Engineering",
   },
   {
     icon: Code2,
-    title: "Research & Development",
+    title: "AI Engineering",
     subtitle: "University at Buffalo",
     period: "2024 - Present",
-    description: "VR applications and cognitive therapy systems",
+    description: "Multi-agent LLM systems, RAG pipelines, and evaluation tooling",
   },
 ]
 
@@ -45,21 +45,20 @@ export function About() {
 
           <div className="space-y-6 max-w-4xl">
             <p className="text-base sm:text-lg leading-relaxed text-foreground text-pretty">
-              Software Engineer with 4+ years of experience building production-grade distributed systems, real-time
-              data pipelines, and scalable backend architectures. Currently pursuing an MS in Computer Science (AI/ML)
-              at the University at Buffalo, combining strong industry execution with advanced research exposure.
+              AI Engineer with 6+ years of experience bridging research prototypes and resilient enterprise
+              infrastructure across healthcare, consulting, and academia. Currently building multi-agent LLM systems at
+              the University at Buffalo, where I completed an MS in Computer Science (AI/ML).
             </p>
             <p className="text-base sm:text-lg leading-relaxed text-foreground text-pretty">
-              At UnitedHealth Group, architected event-driven microservices processing 100K+ events/second, built
-              centralized monitoring platforms that reduced debugging time by 70%, and designed Kafka- and
-              Kubernetes-based streaming workflows that lowered data latency by 30%. Delivered HIPAA-compliant systems
-              while improving overall scalability by 35% through robust system design and cloud-native patterns.
+              At UnitedHealth Group, I architected event-driven microservices and Kafka streaming pipelines processing
+              2M+ daily events, built centralized ELK-based observability that cut MTTD by 40%, and delivered
+              HIPAA-compliant services with 35% lower P95 latency while sustaining 99.9% uptime across three
+              consecutive clean audits.
             </p>
             <p className="text-base sm:text-lg leading-relaxed text-foreground text-pretty">
-              I operate at the intersection of backend engineering, cloud infrastructure, and AI-driven innovation,
-              delivering end-to-end solutions—from real-time telemetry platforms supporting 10,000+ vehicles to
-              immersive AI-powered VR healthcare applications—with a strong focus on reliability, performance, and
-              business impact.
+              Today I own the full LLM lifecycle: LangGraph multi-agent orchestration, RAG with FAISS and pgvector,
+              LoRA/PEFT fine-tuning on Vertex AI, and automated evaluation with golden sets and LLM-as-judge graders.
+              Reliability, measurable outcomes, and clean handoffs are the through-line.
             </p>
           </div>
 

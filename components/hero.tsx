@@ -1,17 +1,17 @@
 "use client"
 
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Github, Linkedin, Mail, Download, Globe } from "lucide-react"
+import { ArrowRight, Github, Linkedin, Mail, Download } from "lucide-react"
 import { motion } from "framer-motion"
 import { useCounter } from "@/lib/use-counter"
 
 export function Hero() {
-  const totalEvents = 100
-  const avgAccuracy = 85
-  const latencyReduction = 30
+  const yearsExperience = 6
+  const dailyEvents = 2
+  const latencyReduction = 35
 
-  const eventsCounter = useCounter(totalEvents, 2000)
-  const accuracyCounter = useCounter(avgAccuracy, 2000)
+  const yearsCounter = useCounter(yearsExperience, 2000)
+  const eventsCounter = useCounter(dailyEvents, 2000)
   const latencyCounter = useCounter(latencyReduction, 2000)
 
   return (
@@ -43,8 +43,8 @@ export function Hero() {
               transition={{ duration: 0.6, delay: 0.15 }}
               className="text-base sm:text-lg md:text-xl text-foreground/90 max-w-3xl leading-relaxed text-pretty"
             >
-              4+ years of industry experience building end-to-end data and AI systems, including real-time pipelines,
-              distributed backends, cloud-native infrastructure, and scalable full-stack applications.
+              6+ years building production AI and data systems across healthcare, consulting, and research: LLM-powered
+              applications, real-time pipelines, distributed backends, and cloud-native infrastructure.
             </motion.p>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -52,7 +52,7 @@ export function Hero() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-lg sm:text-xl md:text-2xl text-muted-foreground font-light tracking-wide font-mono"
             >
-              Software Engineer · AI/ML · Cloud
+              AI Engineer · Backend & Data · Cloud
             </motion.p>
           </div>
 
@@ -62,8 +62,8 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="text-base sm:text-lg md:text-xl text-foreground/90 max-w-3xl leading-relaxed text-pretty"
           >
-            I build production-ready AI systems end-to-end — from multimodal models to cloud-native infrastructure and
-            polished user interfaces.
+            I own the full LLM lifecycle: multi-agent orchestration, RAG, fine-tuning, and automated evaluation,
+            shipped on infrastructure that survives real-world traffic.
           </motion.p>
 
           <motion.div
@@ -72,23 +72,23 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="grid grid-cols-3 gap-4 sm:gap-6 py-6 max-w-2xl"
           >
+            <div ref={yearsCounter.elementRef} className="text-center space-y-1">
+              <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-accent font-mono">
+                {Math.floor(yearsCounter.count)}+
+              </div>
+              <div className="text-xs sm:text-sm text-muted-foreground">Years Experience</div>
+            </div>
             <div ref={eventsCounter.elementRef} className="text-center space-y-1">
               <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-accent font-mono">
-                {Math.floor(eventsCounter.count)}K+
+                {Math.floor(eventsCounter.count)}M+
               </div>
-              <div className="text-xs sm:text-sm text-muted-foreground">Events/Sec</div>
-            </div>
-            <div ref={accuracyCounter.elementRef} className="text-center space-y-1">
-              <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-accent font-mono">
-                {Math.floor(accuracyCounter.count)}%
-              </div>
-              <div className="text-xs sm:text-sm text-muted-foreground">Accuracy</div>
+              <div className="text-xs sm:text-sm text-muted-foreground">Daily Events Processed</div>
             </div>
             <div ref={latencyCounter.elementRef} className="text-center space-y-1">
               <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-accent font-mono">
                 {Math.floor(latencyCounter.count)}%
               </div>
-              <div className="text-xs sm:text-sm text-muted-foreground">Latency ↓</div>
+              <div className="text-xs sm:text-sm text-muted-foreground">P95 Latency ↓</div>
             </div>
           </motion.div>
 
@@ -137,15 +137,6 @@ export function Hero() {
           >
             <span className="text-sm text-muted-foreground font-medium">Connect:</span>
             <div className="flex gap-3">
-              <a
-                href="https://autorsr.xlabub.com/home"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-muted-foreground hover:text-accent transition-all hover:scale-110 active:scale-95"
-                aria-label="Website"
-              >
-                <Globe className="h-5 w-5 sm:h-6 sm:w-6" />
-              </a>
               <a
                 href="https://github.com/Prajjwal54281"
                 target="_blank"

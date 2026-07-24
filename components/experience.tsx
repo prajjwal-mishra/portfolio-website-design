@@ -5,18 +5,18 @@ import { Building2, GraduationCap, Award } from "lucide-react"
 
 const experiences = [
   {
-    role: "Graduate Research Assistant",
+    role: "AI Engineer",
     company: "University at Buffalo",
-    period: "Aug 2024 – Present",
-    type: "Research & Development",
+    period: "Sep 2024 – Present",
+    type: "AI/GenAI Engineering",
     description: [
-      "Built and maintained backend Python systems following secure coding patterns, accessibility considerations, and engineering best practices.",
-      "Developed an agentic AI-powered adaptive web extraction system using Playwright, LangChain, and large language models, resilient to dynamic DOM changes, reducing manual effort by 60%.",
+      "Built and maintain a conversational AI research assistant used by 8 faculty and 25+ graduate researchers, cutting time-to-first-relevant-source from tens of minutes to under 2 minutes per query.",
+      "Re-architected single-prompt reasoning into a LangGraph multi-agent system (planner, retriever, critic) with A2A handoffs and shared MCP context, cutting redundant LLM calls per query by 40%.",
+      "Engineered the end-to-end training lifecycle for a query-planning LLM using LoRA/PEFT on Vertex AI, reducing routing failures by 50% and cutting end-to-end query latency by 25%.",
+      "Built a custom LLM evaluation toolkit (NDCG, MRR, LLM-as-judge graders) over a 120-question golden set, with MLflow prompt versioning and Langfuse/OpenTelemetry tracing.",
       "Co-developed AutoRSR, an ML inference pipeline with production-grade logging and telemetry, reducing evaluation time by 60% and increasing clinical screening throughput.",
-      "Participated in structured code reviews, applied peer feedback, and aligned implementations with team coding standards and design guidelines.",
-      "Integrated observability signals including logs and metrics to support troubleshooting, availability monitoring, and performance analysis.",
     ],
-    highlight: "Python · Machine Learning · LangChain · Playwright",
+    highlight: "LangGraph · RAG · LoRA/PEFT · Vertex AI · Python",
   },
   {
     role: "Software Engineer",
@@ -36,7 +36,7 @@ const experiences = [
   {
     role: "Software Engineer",
     company: "Deloitte",
-    period: "Jun 2021 – Sep 2021",
+    period: "Jul 2021 – Sep 2021",
     type: "Full-Stack Development",
     description: [
       "Developed enterprise full-stack applications using Java, Spring Boot, Angular, and Next.js with a focus on performance, security, and maintainability.",
@@ -47,9 +47,9 @@ const experiences = [
     highlight: "Java · Spring Boot · Angular · Next.js · NestJS",
   },
   {
-    role: "Software Engineering Intern",
+    role: "Software Engineer",
     company: "KPMG",
-    period: "Jan 2021 – Jun 2021",
+    period: "Jan 2020 – Jul 2021",
     type: "Full-Stack Development",
     description: [
       "Built a secure internal risk assessment and vendor compliance platform using Python, Flask, React, and MongoDB.",
@@ -77,6 +77,8 @@ const education = [
 ]
 
 const awards = [
+  { title: "AWS Certified Cloud Practitioner", organization: "Amazon Web Services", year: "" },
+  { title: "Associate Cloud Engineer", organization: "Google Cloud", year: "" },
   { title: "Top 10%, PICOCTF Cybersecurity Competition", organization: "Carnegie Mellon University", year: "2021" },
   { title: "Data Structures and Algorithms, Top Scorer", organization: "NPTEL", year: "2020" },
 ]
@@ -211,7 +213,7 @@ export function Experience() {
                 >
                   <h3 className="font-semibold text-sm sm:text-base text-foreground text-pretty">{award.title}</h3>
                   <p className="text-xs sm:text-sm text-muted-foreground mt-1">{award.organization}</p>
-                  <p className="text-xs text-accent font-mono mt-1">{award.year}</p>
+                  {award.year && <p className="text-xs text-accent font-mono mt-1">{award.year}</p>}
                 </motion.div>
               ))}
             </div>

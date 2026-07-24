@@ -8,22 +8,18 @@ import { Textarea } from "@/components/ui/textarea"
 import { Label } from "@/components/ui/label"
 import { Mail, Github, Linkedin, MapPin, Send } from "lucide-react"
 import { motion } from "framer-motion"
-import { useState } from "react"
-import { toast } from "sonner"
 
 export function Contact() {
-  const [isSubmitting, setIsSubmitting] = useState(false)
-
-  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
-    setIsSubmitting(true)
+    const form = e.target as HTMLFormElement
+    const name = (form.elements.namedItem("name") as HTMLInputElement)?.value ?? ""
+    const email = (form.elements.namedItem("email") as HTMLInputElement)?.value ?? ""
+    const message = (form.elements.namedItem("message") as HTMLTextAreaElement)?.value ?? ""
 
-    // Simulate API call (replace with actual API route)
-    await new Promise((resolve) => setTimeout(resolve, 1000))
-
-    toast.success("Message sent successfully! I'll get back to you soon.")
-    setIsSubmitting(false)
-    ;(e.target as HTMLFormElement).reset()
+    const subject = encodeURIComponent(`Portfolio contact from ${name}`)
+    const body = encodeURIComponent(`${message}\n\nReply to: ${email}`)
+    window.location.href = `mailto:prajjwal.mishra5428@gmail.com?subject=${subject}&body=${body}`
   }
 
   return (
@@ -147,18 +143,12 @@ export function Contact() {
                     className="bg-transparent resize-none"
                   />
                 </div>
-                <Button type="submit" className="w-full" disabled={isSubmitting}>
-                  {isSubmitting ? (
-                    "Sending..."
-                  ) : (
-                    <>
-                      <Send className="h-4 w-4 mr-2" />
-                      Send Message
-                    </>
-                  )}
+                <Button type="submit" className="w-full">
+                  <Send className="h-4 w-4 mr-2" />
+                  Send Message
                 </Button>
                 <p className="text-xs text-muted-foreground text-center">
-                  Note: To enable email functionality, wire up an SMTP service in the API route.
+                  Opens your email client with the message pre-filled.
                 </p>
               </form>
             </motion.div>
@@ -173,7 +163,7 @@ export function Contact() {
         transition={{ duration: 0.5, delay: 0.4 }}
         className="mt-20 sm:mt-24 pt-8 border-t border-border/50 text-center space-y-2"
       >
-        <p className="text-sm text-muted-foreground">© 2025 Prajjwal Mishra. All rights reserved.</p>
+        <p className="text-sm text-muted-foreground">© {new Date().getFullYear()} Prajjwal Mishra. All rights reserved.</p>
         <p className="text-xs text-muted-foreground">Built with Next.js, TypeScript, Tailwind CSS, and Framer Motion</p>
         <div className="pt-2">
           <Button variant="link" className="text-xs" asChild>

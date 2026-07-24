@@ -6,6 +6,24 @@ import { Brain, Code, Database, Cloud, Layout, Workflow } from "lucide-react"
 
 const skillCategories = [
   {
+    category: "AI Engineering & GenAI",
+    icon: Brain,
+    description: "Agentic systems, retrieval, fine-tuning, and evaluation",
+    skills: [
+      "LangGraph",
+      "LangChain",
+      "MCP",
+      "RAG",
+      "FAISS / pgvector",
+      "LoRA/PEFT Fine-tuning",
+      "LLM Evaluation",
+      "Vertex AI",
+      "Multi-Agent Systems",
+      "Prompt Engineering",
+      "Guardrails",
+    ],
+  },
+  {
     category: "Languages",
     icon: Code,
     description: "Core programming languages and scripting",
@@ -33,7 +51,18 @@ const skillCategories = [
     category: "Data Engineering",
     icon: Workflow,
     description: "Real-time streaming and batch processing pipelines",
-    skills: ["Apache Spark", "Kafka", "Kafka Streams", "Hadoop", "Airflow", "ELK Stack", "ETL/ELT", "Data Modeling"],
+    skills: [
+      "Apache Spark",
+      "PySpark",
+      "Kafka",
+      "Debezium CDC",
+      "Apache Iceberg",
+      "dbt",
+      "Airflow",
+      "ELK Stack",
+      "ETL/ELT",
+      "Data Modeling",
+    ],
   },
   {
     category: "Cloud & DevOps",
@@ -42,10 +71,10 @@ const skillCategories = [
     skills: ["AWS", "Kubernetes", "Docker", "Jenkins", "Git", "Terraform", "Prometheus", "Grafana", "Linux"],
   },
   {
-    category: "AI & Machine Learning",
+    category: "Machine Learning",
     icon: Brain,
-    description: "Deep learning, NLP, and generative AI",
-    skills: ["TensorFlow", "PyTorch", "scikit-learn", "Transformers", "Generative AI", "NLP", "Anomaly Detection"],
+    description: "Deep learning, NLP, and classical ML",
+    skills: ["PyTorch", "TensorFlow", "scikit-learn", "Transformers", "NLP", "Anomaly Detection"],
   },
   {
     category: "Concepts & Methodologies",
