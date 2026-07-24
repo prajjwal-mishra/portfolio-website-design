@@ -1,22 +1,21 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { Building2, GraduationCap, Award } from "lucide-react"
 
 const experiences = [
   {
-    role: "Graduate Research Assistant",
+    role: "AI Engineer",
     company: "University at Buffalo",
-    period: "Aug 2024 – Present",
-    type: "Research & Development",
+    period: "Sep 2024 – Present",
+    type: "AI/GenAI Engineering",
     description: [
-      "Built and maintained backend Python systems following secure coding patterns, accessibility considerations, and engineering best practices.",
-      "Developed an agentic AI-powered adaptive web extraction system using Playwright, LangChain, and large language models, resilient to dynamic DOM changes, reducing manual effort by 60%.",
+      "Built and maintain a conversational AI research assistant used by 8 faculty and 25+ graduate researchers, cutting time-to-first-relevant-source from tens of minutes to under 2 minutes per query.",
+      "Re-architected single-prompt reasoning into a LangGraph multi-agent system (planner, retriever, critic) with A2A handoffs and shared MCP context, cutting redundant LLM calls per query by 40%.",
+      "Engineered the end-to-end training lifecycle for a query-planning LLM using LoRA/PEFT on Vertex AI, reducing routing failures by 50% and cutting end-to-end query latency by 25%.",
+      "Built a custom LLM evaluation toolkit (NDCG, MRR, LLM-as-judge graders) over a 120-question golden set, with MLflow prompt versioning and Langfuse/OpenTelemetry tracing.",
       "Co-developed AutoRSR, an ML inference pipeline with production-grade logging and telemetry, reducing evaluation time by 60% and increasing clinical screening throughput.",
-      "Participated in structured code reviews, applied peer feedback, and aligned implementations with team coding standards and design guidelines.",
-      "Integrated observability signals including logs and metrics to support troubleshooting, availability monitoring, and performance analysis.",
     ],
-    highlight: "Python · Machine Learning · LangChain · Playwright",
+    highlight: "LangGraph · RAG · LoRA/PEFT · Vertex AI · Python",
   },
   {
     role: "Software Engineer",
@@ -36,7 +35,7 @@ const experiences = [
   {
     role: "Software Engineer",
     company: "Deloitte",
-    period: "Jun 2021 – Sep 2021",
+    period: "Jul 2021 – Sep 2021",
     type: "Full-Stack Development",
     description: [
       "Developed enterprise full-stack applications using Java, Spring Boot, Angular, and Next.js with a focus on performance, security, and maintainability.",
@@ -47,9 +46,9 @@ const experiences = [
     highlight: "Java · Spring Boot · Angular · Next.js · NestJS",
   },
   {
-    role: "Software Engineering Intern",
+    role: "Software Engineer",
     company: "KPMG",
-    period: "Jan 2021 – Jun 2021",
+    period: "Jan 2020 – Jul 2021",
     type: "Full-Stack Development",
     description: [
       "Built a secure internal risk assessment and vendor compliance platform using Python, Flask, React, and MongoDB.",
@@ -77,143 +76,97 @@ const education = [
 ]
 
 const awards = [
+  { title: "AWS Certified Cloud Practitioner", organization: "Amazon Web Services", year: "" },
+  { title: "Associate Cloud Engineer", organization: "Google Cloud", year: "" },
   { title: "Top 10%, PICOCTF Cybersecurity Competition", organization: "Carnegie Mellon University", year: "2021" },
   { title: "Data Structures and Algorithms, Top Scorer", organization: "NPTEL", year: "2020" },
 ]
 
 export function Experience() {
   return (
-    <section id="experience" className="px-4 sm:px-6 lg:px-8 py-20 sm:py-32">
-      <div className="max-w-5xl mx-auto">
+    <section id="experience" className="border-t border-line bg-panel/25">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-20 sm:py-28">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="space-y-16 sm:space-y-20"
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true, margin: "-80px" }}
+          transition={{ duration: 0.6 }}
+          className="space-y-14 sm:space-y-16"
         >
-          {/* Experience */}
-          <div className="space-y-12">
-            <div className="space-y-4">
-              <div className="flex items-center gap-3">
-                <Building2 className="h-7 w-7 sm:h-8 sm:w-8 text-accent" />
-                <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-balance">Experience</h2>
-              </div>
-              <div className="h-1 w-20 bg-gradient-to-r from-accent to-accent/50 rounded-full" />
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div className="space-y-3">
+              <p className="section-key">runtime log</p>
+              <h2 className="display text-5xl sm:text-6xl md:text-7xl text-foreground">Experience</h2>
             </div>
-
-            <div className="space-y-8 sm:space-y-10">
-              {experiences.map((exp, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, x: -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className="relative pl-6 sm:pl-8"
-                >
-                  {index !== experiences.length - 1 && (
-                    <div className="absolute left-[7px] sm:left-[9px] top-4 bottom-0 w-[2px] bg-border/40" />
-                  )}
-                  <div className="absolute left-0 sm:left-[1px] top-0 h-4 w-4 rounded-full bg-accent ring-4 ring-background shadow-lg shadow-accent/20" />
-
-                  <div className="space-y-3 sm:space-y-4 pb-2">
-                    <div className="space-y-2">
-                      <div className="flex flex-col gap-1 sm:gap-2">
-                        <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1 sm:gap-2">
-                          <h3 className="text-lg sm:text-xl font-bold text-foreground">{exp.role}</h3>
-                          <span className="text-sm text-muted-foreground font-mono">{exp.period}</span>
-                        </div>
-                        <p className="text-base sm:text-lg text-foreground/90 font-medium">{exp.company}</p>
-                        <p className="text-xs sm:text-sm text-accent font-medium">{exp.type}</p>
-                      </div>
-                    </div>
-                    <ul className="space-y-2 text-muted-foreground text-sm sm:text-base">
-                      {exp.description.map((item, itemIndex) => (
-                        <li key={itemIndex} className="flex gap-2 sm:gap-3 leading-relaxed">
-                          <span className="text-accent mt-1.5 flex-shrink-0">•</span>
-                          <span className="text-pretty">{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                    <div className="pt-2">
-                      <span className="text-xs font-mono text-muted-foreground bg-muted px-3 py-1.5 rounded-md inline-block">
-                        {exp.highlight}
-                      </span>
-                    </div>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
+            <p className="data text-[11px] uppercase tracking-[0.2em] text-dim pb-2">2020 → present</p>
           </div>
 
-          {/* Education */}
-          <div className="space-y-12">
-            <div className="space-y-4">
-              <div className="flex items-center gap-3">
-                <GraduationCap className="h-7 w-7 sm:h-8 sm:w-8 text-accent" />
-                <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-balance">Education</h2>
-              </div>
-              <div className="h-1 w-20 bg-gradient-to-r from-accent to-accent/50 rounded-full" />
-            </div>
+          {/* Log entries: mono period gutter, no cards */}
+          <div className="space-y-0">
+            {experiences.map((exp) => (
+              <article
+                key={`${exp.company}-${exp.period}`}
+                className="group grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 border-t border-line py-10 first:border-t-0 first:pt-0"
+              >
+                <div className="md:col-span-3 space-y-2">
+                  <p className="data text-xs tracking-[0.14em] text-trace">{exp.period}</p>
+                  <p className="data text-[10px] uppercase tracking-[0.22em] text-dim">{exp.type}</p>
+                </div>
 
-            <div className="space-y-6 sm:space-y-8">
-              {education.map((edu, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, x: -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className="relative pl-6 sm:pl-8"
-                >
-                  {index !== education.length - 1 && (
-                    <div className="absolute left-[7px] sm:left-[9px] top-4 bottom-0 w-[2px] bg-border/40" />
-                  )}
-                  <div className="absolute left-0 sm:left-[1px] top-0 h-4 w-4 rounded-full bg-accent ring-4 ring-background shadow-lg shadow-accent/20" />
-
-                  <div className="space-y-2 pb-2">
-                    <div className="flex flex-col gap-1 sm:gap-2">
-                      <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1 sm:gap-2">
-                        <h3 className="text-base sm:text-lg font-bold text-foreground text-pretty">{edu.degree}</h3>
-                        <span className="text-sm text-muted-foreground font-mono">{edu.period}</span>
-                      </div>
-                      <p className="text-sm sm:text-base text-foreground/90 font-medium">{edu.school}</p>
-                      <p className="text-xs sm:text-sm text-muted-foreground">{edu.location}</p>
-                    </div>
+                <div className="md:col-span-9 space-y-4">
+                  <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                    <h3 className="display text-2xl sm:text-3xl text-foreground group-hover:text-signal transition-colors">
+                      {exp.role}
+                    </h3>
+                    <span className="data text-sm text-dim">@ {exp.company}</span>
                   </div>
-                </motion.div>
-              ))}
-            </div>
+
+                  <ul className="space-y-2.5 max-w-3xl">
+                    {exp.description.map((item, itemIndex) => (
+                      <li key={itemIndex} className="flex gap-3 text-sm sm:text-[15px] leading-relaxed text-dim">
+                        <span className="text-signal/70 select-none mt-[3px]" aria-hidden="true">
+                          ▸
+                        </span>
+                        <span className="text-pretty">{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <p className="data text-xs text-trace/90 tracking-wide pt-1">{exp.highlight}</p>
+                </div>
+              </article>
+            ))}
           </div>
 
-          {/* Awards */}
-          <div className="space-y-8">
-            <div className="space-y-4">
-              <div className="flex items-center gap-3">
-                <Award className="h-6 w-6 sm:h-7 sm:w-7 text-accent" />
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-balance">
-                  Awards & Certifications
-                </h2>
-              </div>
-              <div className="h-1 w-20 bg-gradient-to-r from-accent to-accent/50 rounded-full" />
+          {/* Education + certs: two-column footer of the log */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 border-t border-line pt-12">
+            <div className="space-y-6">
+              <p className="section-key">education</p>
+              <ul className="space-y-6">
+                {education.map((edu) => (
+                  <li key={edu.degree} className="space-y-1">
+                    <p className="data text-xs tracking-[0.14em] text-trace">{edu.period}</p>
+                    <h3 className="display text-xl sm:text-2xl text-foreground">{edu.school}</h3>
+                    <p className="text-sm text-dim">{edu.degree}</p>
+                    <p className="data text-[11px] uppercase tracking-[0.18em] text-dim/70">{edu.location}</p>
+                  </li>
+                ))}
+              </ul>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {awards.map((award, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, scale: 0.95 }}
-                  whileInView={{ opacity: 1, scale: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className="p-4 sm:p-5 rounded-lg border border-border bg-card hover:border-accent/50 transition-all"
-                >
-                  <h3 className="font-semibold text-sm sm:text-base text-foreground text-pretty">{award.title}</h3>
-                  <p className="text-xs sm:text-sm text-muted-foreground mt-1">{award.organization}</p>
-                  <p className="text-xs text-accent font-mono mt-1">{award.year}</p>
-                </motion.div>
-              ))}
+            <div className="space-y-6">
+              <p className="section-key">Awards &amp; Certifications</p>
+              <ul className="space-y-4">
+                {awards.map((award) => (
+                  <li key={award.title} className="flex items-baseline justify-between gap-4 border-b border-line pb-3">
+                    <div>
+                      <h3 className="text-sm font-medium text-foreground">{award.title}</h3>
+                      <p className="text-xs text-dim mt-0.5">{award.organization}</p>
+                    </div>
+                    {award.year && <span className="data text-xs text-trace shrink-0">{award.year}</span>}
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </motion.div>
