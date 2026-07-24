@@ -2,7 +2,7 @@
 
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog"
 import { ScrollArea } from "@/components/ui/scroll-area"
-import { X } from "lucide-react"
+import { Github, X } from "lucide-react"
 
 interface Project {
   id: string
@@ -96,6 +96,20 @@ export function ProjectModal({ project, isOpen, onClose }: ProjectModalProps) {
               <SectionKey>Technologies</SectionKey>
               <p className="data text-xs text-dim leading-loose">{project.technologies.join(" · ")}</p>
             </div>
+
+            {project.githubUrl && (
+              <div className="pt-5 border-t border-line">
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 border border-line rounded-md px-4 py-2.5 text-sm text-foreground hover:border-signal/60 hover:text-signal transition"
+                >
+                  <Github className="h-4 w-4" />
+                  View on GitHub
+                </a>
+              </div>
+            )}
           </div>
         </ScrollArea>
       </DialogContent>
