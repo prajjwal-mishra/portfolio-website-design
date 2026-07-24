@@ -70,7 +70,7 @@ const education = [
   {
     degree: "B.Tech, Electronics and Computer Engineering",
     school: "VIT University",
-    period: "Jun 2017 – Jul 2021",
+    period: "",
     location: "Vellore, India",
   },
 ]
@@ -145,7 +145,7 @@ export function Experience() {
               <ul className="space-y-6">
                 {education.map((edu) => (
                   <li key={edu.degree} className="space-y-1">
-                    <p className="data text-xs tracking-[0.14em] text-trace">{edu.period}</p>
+                    {edu.period && <p className="data text-xs tracking-[0.14em] text-trace">{edu.period}</p>}
                     <h3 className="display text-xl sm:text-2xl text-foreground">{edu.school}</h3>
                     <p className="text-sm text-dim">{edu.degree}</p>
                     <p className="data text-[11px] uppercase tracking-[0.18em] text-dim/70">{edu.location}</p>
