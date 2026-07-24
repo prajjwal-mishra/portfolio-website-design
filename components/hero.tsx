@@ -117,6 +117,11 @@ export function Hero() {
               <span className="data text-[11px] uppercase tracking-[0.18em] text-dim">{s.label}</span>
             </div>
           ))}
+          <div className="flex items-center gap-2">
+            <span className="data text-[11px] uppercase tracking-[0.18em] text-signal border border-signal/40 rounded px-2.5 py-1">
+              AWS + GCP Certified
+            </span>
+          </div>
           <div className="ml-auto hidden md:flex items-baseline gap-3">
             <span className="data text-[11px] uppercase tracking-[0.18em] text-dim">New York, US</span>
           </div>
