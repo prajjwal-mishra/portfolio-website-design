@@ -1,13 +1,10 @@
 "use client"
 
-import { Badge } from "@/components/ui/badge"
 import { motion } from "framer-motion"
-import { Brain, Code, Database, Cloud, Layout, Workflow } from "lucide-react"
 
 const skillCategories = [
   {
     category: "AI Engineering & GenAI",
-    icon: Brain,
     description: "Agentic systems, retrieval, fine-tuning, and evaluation",
     skills: [
       "LangGraph",
@@ -25,31 +22,26 @@ const skillCategories = [
   },
   {
     category: "Languages",
-    icon: Code,
     description: "Core programming languages and scripting",
     skills: ["Python", "Java", "C++", "C#", "JavaScript", "TypeScript", "SQL", "Bash"],
   },
   {
     category: "Frontend Development",
-    icon: Layout,
     description: "Modern web applications and responsive UI",
     skills: ["React", "Angular", "Next.js", "HTML5/CSS3", "Responsive UI", "JavaScript (ES6+)"],
   },
   {
     category: "Backend Development",
-    icon: Code,
     description: "Scalable APIs and microservices architecture",
     skills: ["REST APIs", "Node.js", "Spring Boot", "Flask", "FastAPI", "Microservices"],
   },
   {
     category: "Databases",
-    icon: Database,
     description: "SQL, NoSQL, and distributed data stores",
     skills: ["MySQL", "PostgreSQL", "MongoDB", "Snowflake", "Elasticsearch", "Redis", "Cassandra", "Hive"],
   },
   {
     category: "Data Engineering",
-    icon: Workflow,
     description: "Real-time streaming and batch processing pipelines",
     skills: [
       "Apache Spark",
@@ -66,19 +58,16 @@ const skillCategories = [
   },
   {
     category: "Cloud & DevOps",
-    icon: Cloud,
     description: "Cloud-native infrastructure and CI/CD automation",
     skills: ["AWS", "Kubernetes", "Docker", "Jenkins", "Git", "Terraform", "Prometheus", "Grafana", "Linux"],
   },
   {
     category: "Machine Learning",
-    icon: Brain,
     description: "Deep learning, NLP, and classical ML",
     skills: ["PyTorch", "TensorFlow", "scikit-learn", "Transformers", "NLP", "Anomaly Detection"],
   },
   {
     category: "Concepts & Methodologies",
-    icon: Workflow,
     description: "Software engineering principles and practices",
     skills: ["OOP", "Agile/Scrum", "Distributed Systems", "Data Structures", "Design Patterns", "SDLC"],
   },
@@ -86,63 +75,47 @@ const skillCategories = [
 
 export function Skills() {
   return (
-    <section id="skills" className="px-4 sm:px-6 lg:px-8 py-20 sm:py-32">
-      <div className="max-w-6xl mx-auto">
+    <section id="skills" className="border-t border-line">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-10 py-20 sm:py-28">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="space-y-12 sm:space-y-16"
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true, margin: "-80px" }}
+          transition={{ duration: 0.6 }}
+          className="space-y-12"
         >
-          <div className="space-y-4">
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-balance">Technical Skills</h2>
-            <div className="h-1 w-20 bg-gradient-to-r from-accent to-accent/50 rounded-full" />
-            <p className="text-base sm:text-lg text-muted-foreground max-w-2xl pt-2">
+          <div className="space-y-3">
+            <p className="section-key">registry</p>
+            <h2 className="display text-5xl sm:text-6xl md:text-7xl text-foreground">Technical Skills</h2>
+            <p className="text-base sm:text-lg text-dim max-w-2xl pt-1">
               Full-stack expertise across backend systems, cloud infrastructure, data engineering, and AI/ML
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6">
-            {skillCategories.map((category, index) => {
-              const Icon = category.icon
-              return (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: index * 0.08 }}
-                  className="group"
-                >
-                  <div className="h-full p-5 sm:p-6 rounded-xl border border-border bg-card hover:border-accent/50 hover:shadow-lg transition-all duration-300 space-y-4">
-                    <div className="flex items-start gap-3 sm:gap-4">
-                      <div className="p-2.5 sm:p-3 rounded-lg bg-accent/10 text-accent group-hover:bg-accent group-hover:text-accent-foreground transition-all duration-300 flex-shrink-0">
-                        <Icon className="h-4 w-4 sm:h-5 sm:w-5" />
-                      </div>
-                      <div className="flex-1 space-y-1.5">
-                        <h3 className="font-bold text-base sm:text-lg text-foreground">{category.category}</h3>
-                        <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
-                          {category.description}
-                        </p>
-                      </div>
-                    </div>
-                    <div className="flex flex-wrap gap-2 pt-1">
-                      {category.skills.map((skill, skillIndex) => (
-                        <Badge
-                          key={skillIndex}
-                          variant="secondary"
-                          className="text-xs hover:bg-secondary hover:border-accent/30 transition-all cursor-default"
-                        >
-                          {skill}
-                        </Badge>
-                      ))}
-                    </div>
-                  </div>
-                </motion.div>
-              )
-            })}
-          </div>
+          {/* Definition list: key left, values right */}
+          <dl className="border-t border-line">
+            {skillCategories.map((category) => (
+              <div
+                key={category.category}
+                className="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-8 border-b border-line py-6"
+              >
+                <dt className="md:col-span-4">
+                  <h3 className="display text-xl sm:text-2xl text-foreground">{category.category}</h3>
+                  <p className="text-xs text-dim/80 mt-1 leading-relaxed">{category.description}</p>
+                </dt>
+                <dd className="md:col-span-8 flex flex-wrap items-start gap-x-2 gap-y-2 pt-1">
+                  {category.skills.map((skill) => (
+                    <span
+                      key={skill}
+                      className="data text-xs text-foreground/90 bg-panel border border-line rounded px-2.5 py-1 hover:border-signal/50 hover:text-signal transition-colors cursor-default"
+                    >
+                      {skill}
+                    </span>
+                  ))}
+                </dd>
+              </div>
+            ))}
+          </dl>
         </motion.div>
       </div>
     </section>
