@@ -20,20 +20,27 @@ const companies = [
 export function Companies() {
   return (
     <section className="border-b border-line">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-8 sm:py-10">
-        <div className="flex flex-col sm:flex-row sm:items-center gap-6 sm:gap-10">
-          <span className="section-key shrink-0">Where I&apos;ve Worked</span>
-          <div className="flex flex-wrap items-center gap-3 sm:gap-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-16 sm:py-20">
+        <div className="space-y-8 sm:space-y-10">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div className="space-y-3">
+              <p className="section-key">trusted by</p>
+              <h2 className="display text-4xl sm:text-5xl md:text-6xl text-foreground">Where I&apos;ve Worked</h2>
+            </div>
+            <p className="data text-[11px] uppercase tracking-[0.2em] text-dim pb-2">healthcare · consulting</p>
+          </div>
+
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
             {companies.map((company) => (
               <div
                 key={company.name}
-                className="flex items-center justify-center bg-[#E9EEF8] rounded-md px-4 h-12 opacity-80 hover:opacity-100 transition-opacity"
+                className="group flex items-center justify-center bg-[#E9EEF8] rounded-lg h-28 sm:h-32 px-6 transition-transform hover:-translate-y-1"
               >
                 <img
                   src={company.logo || "/placeholder.svg"}
                   alt={`${company.name} logo`}
                   loading="lazy"
-                  className="h-6 sm:h-7 w-auto object-contain"
+                  className="max-h-14 sm:max-h-16 w-auto object-contain"
                 />
               </div>
             ))}

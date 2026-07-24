@@ -1,6 +1,25 @@
 {
   "projects": [
     {
+      "id": "ub-research-assistant",
+      "name": "UB Research Assistant",
+      "tagline": "Multi-Agent LLM Research Assistant for Faculty and Graduate Researchers",
+      "description": "A conversational AI research assistant built and maintained at the University at Buffalo, used by 8 faculty and 25+ graduate researchers to find relevant sources in seconds instead of tens of minutes.",
+      "problem": "Researchers spent tens of minutes per query hunting for relevant sources, and single-prompt reasoning produced redundant LLM calls and failures that were impossible to trace to a cause.",
+      "solution": "Re-architected single-prompt reasoning into a LangGraph multi-agent system (planner, retriever, critic) with A2A handoffs and shared MCP context, and engineered the training lifecycle for a query-planning LLM using LoRA/PEFT on Vertex AI.",
+      "technologies": ["LangGraph", "LangChain", "MCP", "RAG", "FAISS / pgvector", "LoRA/PEFT", "Vertex AI", "MLflow", "Langfuse", "Python"],
+      "metrics": [
+        { "value": "<2 min", "label": "Time to First Source" },
+        { "value": "40%", "label": "Fewer Redundant LLM Calls" },
+        { "value": "50%", "label": "Fewer Routing Failures" }
+      ],
+      "impact": "Cut time-to-first-relevant-source from tens of minutes to under 2 minutes per query for 8 faculty and 25+ graduate researchers. Multi-agent orchestration reduced redundant LLM calls per query by 40% and made failures traceable to a single agent, while LoRA/PEFT query planning cut routing failures by 50% and end-to-end latency by 25%.",
+      "architecture": "User query -> LangGraph planner -> retriever agent (RAG over FAISS/pgvector) -> critic agent -> shared MCP context -> query-planning LLM (LoRA/PEFT on Vertex AI) -> grounded answer, with MLflow prompt versioning and Langfuse/OpenTelemetry tracing",
+      "lessons": "Constraining reasoning into an explicit agent graph, rather than one large prompt, is what made the system both cheaper and debuggable. A custom evaluation toolkit over a golden set caught regressions before researchers ever saw them.",
+      "githubUrl": "",
+      "liveUrl": ""
+    },
+    {
       "id": "skypulse-agent",
       "name": "SkyPulse Agent",
       "tagline": "LangGraph + MCP Agent Deployed Live on GCP / Vertex AI",
