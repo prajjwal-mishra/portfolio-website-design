@@ -35,7 +35,7 @@
       "impact": "Serves as a working reference for production agent architecture: graph-based orchestration, protocol-based tool access, and cloud-native deployment rather than a local demo.",
       "architecture": "User query -> LangGraph planner/executor graph -> MCP tool servers -> Vertex AI model calls -> response synthesis -> hosted endpoint on GCP",
       "lessons": "Agent reliability comes from constraining the graph, not from bigger prompts. Explicit state transitions and typed tool contracts made failures traceable and recoverable.",
-      "githubUrl": "https://github.com/Prajjwal54281",
+      "githubUrl": "https://github.com/prajjwal-mishra",
       "liveUrl": ""
     },
     {
@@ -54,7 +54,7 @@
       "impact": "One integration surface serves every MCP-compatible agent, replacing per-agent glue code and centralizing access control for enterprise systems.",
       "architecture": "AI agent / MCP client -> ContextCore MCP server -> tool routing layer -> Jira / Slack / SQL connectors -> structured results back over MCP",
       "lessons": "Protocol-first design pays off: once tools are typed and discoverable, new agents get enterprise access for free, and security review happens in one place instead of everywhere.",
-      "githubUrl": "https://github.com/Prajjwal54281",
+      "githubUrl": "https://github.com/prajjwal-mishra",
       "liveUrl": ""
     },
     {
@@ -73,7 +73,7 @@
       "impact": "Implemented a scalable, real-time inference pipeline to process audio streams, flag at-risk cases, and generate structured outputs for downstream clinical and analytics use.",
       "architecture": "Audio input -> preprocessing pipeline -> speech model analysis (vocal patterns, demographics) -> real-time inference engine -> risk assessment -> structured clinical output",
       "lessons": "Developed robust validation pipelines ensuring model reproducibility for clinical applications. Learned to balance accuracy with real-time performance requirements.",
-      "githubUrl": "https://github.com/Prajjwal54281",
+      "githubUrl": "https://github.com/prajjwal-mishra",
       "liveUrl": "https://autorsr.xlabub.com/home"
     },
     {
@@ -111,7 +111,7 @@
       "impact": "Turns static campaign reporting into an interactive, question-driven workflow, with retrieval grounding to keep answers tied to the underlying data.",
       "architecture": "Campaign data -> embedding + indexing -> retrieval layer -> LLM answer synthesis with citations -> Next.js frontend on Vercel",
       "lessons": "Retrieval quality dominates answer quality. Investing in chunking, indexing, and grounding checks mattered more than model choice.",
-      "githubUrl": "https://github.com/Prajjwal54281",
+      "githubUrl": "https://github.com/prajjwal-mishra",
       "liveUrl": ""
     },
     {
@@ -130,7 +130,7 @@
       "impact": "Built Flask APIs and React frontend for real-time alerts and exam monitoring with optimized inference pipelines. Published research paper 'Proctoring System using DL Techniques' at AIRHS 22.",
       "architecture": "WebRTC video stream -> face detection and tracking -> multi-model analysis (gaze, pose, phone detection) -> Redis event queue -> alert aggregation -> admin dashboard",
       "lessons": "Optimized deep learning inference pipelines for real-time performance; implemented robust alert systems to minimize false positives while maintaining high security.",
-      "githubUrl": "https://github.com/Prajjwal54281",
+      "githubUrl": "https://github.com/prajjwal-mishra",
       "liveUrl": ""
     }
   ]

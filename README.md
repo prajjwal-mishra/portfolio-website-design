@@ -48,7 +48,7 @@ This is my personal portfolio website showcasing my experience, projects, and te
 Clone the repository:
 
 ```bash
-git clone https://github.com/Prajjwal54281/portfolio-website-design.git
+git clone https://github.com/prajjwal-mishra/portfolio-website-design.git
 cd portfolio-website-design
 ```
 
@@ -85,7 +85,7 @@ http://localhost:3000
 If you’d like to connect, collaborate, or discuss opportunities, feel free to reach out:
 
 LinkedIn: https://www.linkedin.com/in/mishraprajjwal/  
-GitHub: https://github.com/Prajjwal54281  
+GitHub: https://github.com/prajjwal-mishra  
 Portfolio: https://prajjwal-sde.vercel.app/
 
 ---

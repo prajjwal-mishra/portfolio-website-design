@@ -72,7 +72,7 @@ export function Hero() {
             <div className="flex items-center gap-5 pt-2 text-dim">
               <span className="data text-xs tracking-widest uppercase">Connect</span>
               <a
-                href="https://github.com/Prajjwal54281"
+                href="https://github.com/prajjwal-mishra"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="GitHub"

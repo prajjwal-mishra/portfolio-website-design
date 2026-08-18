@@ -60,7 +60,7 @@ export function Contact() {
 
             <div className="flex flex-wrap gap-6 pt-4">
               <a
-                href="https://github.com/Prajjwal54281"
+                href="https://github.com/prajjwal-mishra"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 data text-xs uppercase tracking-[0.2em] text-dim hover:text-signal transition-colors"
