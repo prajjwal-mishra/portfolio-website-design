@@ -48,7 +48,7 @@ const experiences = [
   {
     role: "Software Engineer",
     company: "KPMG",
-    period: "Jan 2020 – Jul 2021",
+    period: "Jan 2021 – Jul 2021",
     type: "Full-Stack Development",
     description: [
       "Built a secure internal risk assessment and vendor compliance platform using Python, Flask, React, and MongoDB.",
@@ -98,7 +98,7 @@ export function Experience() {
               <p className="section-key">runtime log</p>
               <h2 className="display text-5xl sm:text-6xl md:text-7xl text-foreground">Experience</h2>
             </div>
-            <p className="data text-[11px] uppercase tracking-[0.2em] text-dim pb-2">2020 → present</p>
+            <p className="data text-[11px] uppercase tracking-[0.2em] text-dim pb-2">2021 → present</p>
           </div>
 
           {/* Log entries: mono period gutter, no cards */}

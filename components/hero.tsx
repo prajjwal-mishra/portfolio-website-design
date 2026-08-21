@@ -5,7 +5,7 @@ import { motion } from "framer-motion"
 import { PipelineSchematic } from "@/components/pipeline-schematic"
 
 const stats = [
-  { value: "6+", label: "Years Experience" },
+  { value: "5+", label: "Years Experience" },
   { value: "2M+", label: "Daily Events Processed" },
   { value: "35%", label: "P95 Latency ↓" },
 ]
@@ -36,7 +36,7 @@ export function Hero() {
 
             <div className="space-y-4 max-w-xl">
               <p className="text-base sm:text-lg leading-relaxed text-foreground/90 text-pretty">
-                6+ years building production AI and data systems across healthcare, consulting, and research: LLM-powered
+                5+ years building production AI and data systems across healthcare, consulting, and research: LLM-powered
                 applications, real-time pipelines, distributed backends, and cloud-native infrastructure.
               </p>
               <p className="text-base sm:text-lg leading-relaxed text-dim text-pretty">

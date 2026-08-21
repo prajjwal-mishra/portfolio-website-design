@@ -10,9 +10,9 @@ const timeline = [
     description: "AI/ML specialization with focus on multimodal systems",
   },
   {
-    title: "6+ Years Industry",
+    title: "5+ Years Industry",
     subtitle: "UnitedHealth · Deloitte · KPMG",
-    period: "2020 - 2024",
+    period: "2021 - 2024",
     description: "Backend, Platform, and Data Engineering",
   },
   {
@@ -45,7 +45,7 @@ export function About() {
           {/* Narrow editorial column */}
           <div className="lg:col-span-6 space-y-6 max-w-[62ch]">
             <p className="text-base sm:text-lg leading-[1.75] text-foreground text-pretty">
-              AI Engineer with 6+ years of experience bridging research prototypes and resilient enterprise
+              AI Engineer with 5+ years of experience bridging research prototypes and resilient enterprise
               infrastructure across healthcare, consulting, and academia. Currently building multi-agent LLM systems at
               the University at Buffalo, where I completed an MS in Computer Science (AI/ML).
             </p>

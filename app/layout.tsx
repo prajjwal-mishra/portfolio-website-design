@@ -22,7 +22,7 @@ const plexMono = IBM_Plex_Mono({
 })
 
 const siteDescription =
-  "AI Engineer with 6+ years across healthcare, consulting, and research. LLM systems (LangGraph, RAG, fine-tuning, evaluation), real-time data platforms, and cloud-native backends."
+  "AI Engineer with 5+ years across healthcare, consulting, and research. LLM systems (LangGraph, RAG, fine-tuning, evaluation), real-time data platforms, and cloud-native backends."
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://prajjwal-sde.vercel.app"),
