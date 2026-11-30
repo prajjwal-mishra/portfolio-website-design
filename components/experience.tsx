@@ -6,7 +6,6 @@ const experiences = [
   {
     role: "AI Engineer",
     company: "University at Buffalo",
-    period: "Sep 2024 – Present",
     type: "AI/GenAI Engineering",
     description: [
       "Built and maintain a conversational AI research assistant used by 8 faculty and 25+ graduate researchers, cutting time-to-first-relevant-source from tens of minutes to under 2 minutes per query.",
@@ -20,7 +19,6 @@ const experiences = [
   {
     role: "Software Engineer",
     company: "UnitedHealth Group",
-    period: "Sep 2021 – Aug 2024",
     type: "Backend & Data Engineering",
     description: [
       "Architected and engineered cloud-native backend and RESTful microservices in Java, Spring Boot, and Python, contributing to the modernization of 15+ legacy healthcare systems into a scalable microservices platform serving 200K+ members.",
@@ -35,7 +33,6 @@ const experiences = [
   {
     role: "Software Engineer",
     company: "Deloitte",
-    period: "Jul 2021 – Sep 2021",
     type: "Full-Stack Development",
     description: [
       "Developed enterprise full-stack applications using Java, Spring Boot, Angular, and Next.js with a focus on performance, security, and maintainability.",
@@ -48,7 +45,6 @@ const experiences = [
   {
     role: "Software Engineer",
     company: "KPMG",
-    period: "Jan 2021 – Jul 2021",
     type: "Full-Stack Development",
     description: [
       "Built a secure internal risk assessment and vendor compliance platform using Python, Flask, React, and MongoDB.",
@@ -64,22 +60,20 @@ const education = [
   {
     degree: "MS in Computer Science and Engineering (AI/ML)",
     school: "University at Buffalo",
-    period: "Aug 2024 – Dec 2025",
     location: "Buffalo, NY",
   },
   {
     degree: "B.Tech, Electronics and Computer Engineering",
     school: "VIT University",
-    period: "",
     location: "Vellore, India",
   },
 ]
 
 const awards = [
-  { title: "AWS Certified Cloud Practitioner", organization: "Amazon Web Services", year: "" },
-  { title: "Associate Cloud Engineer", organization: "Google Cloud", year: "" },
-  { title: "Top 10%, PICOCTF Cybersecurity Competition", organization: "Carnegie Mellon University", year: "2021" },
-  { title: "Data Structures and Algorithms, Top Scorer", organization: "NPTEL", year: "2020" },
+  { title: "AWS Certified Cloud Practitioner", organization: "Amazon Web Services" },
+  { title: "Associate Cloud Engineer", organization: "Google Cloud" },
+  { title: "Top 10%, PICOCTF Cybersecurity Competition", organization: "Carnegie Mellon University" },
+  { title: "Data Structures and Algorithms, Top Scorer", organization: "NPTEL" },
 ]
 
 export function Experience() {
@@ -98,18 +92,16 @@ export function Experience() {
               <p className="section-key">runtime log</p>
               <h2 className="display text-5xl sm:text-6xl md:text-7xl text-foreground">Experience</h2>
             </div>
-            <p className="data text-[11px] uppercase tracking-[0.2em] text-dim pb-2">2021 → present</p>
           </div>
 
-          {/* Log entries: mono period gutter, no cards */}
+          {/* Log entries: mono type gutter, no cards */}
           <div className="space-y-0">
             {experiences.map((exp) => (
               <article
-                key={`${exp.company}-${exp.period}`}
+                key={`${exp.company}-${exp.role}`}
                 className="group grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 border-t border-line py-10 first:border-t-0 first:pt-0"
               >
                 <div className="md:col-span-3 space-y-2">
-                  <p className="data text-xs tracking-[0.14em] text-trace">{exp.period}</p>
                   <p className="data text-[10px] uppercase tracking-[0.22em] text-dim">{exp.type}</p>
                 </div>
 
@@ -145,7 +137,6 @@ export function Experience() {
               <ul className="space-y-6">
                 {education.map((edu) => (
                   <li key={edu.degree} className="space-y-1">
-                    {edu.period && <p className="data text-xs tracking-[0.14em] text-trace">{edu.period}</p>}
                     <h3 className="display text-xl sm:text-2xl text-foreground">{edu.school}</h3>
                     <p className="text-sm text-dim">{edu.degree}</p>
                     <p className="data text-[11px] uppercase tracking-[0.18em] text-dim/70">{edu.location}</p>
@@ -163,7 +154,6 @@ export function Experience() {
                       <h3 className="text-sm font-medium text-foreground">{award.title}</h3>
                       <p className="text-xs text-dim mt-0.5">{award.organization}</p>
                     </div>
-                    {award.year && <span className="data text-xs text-trace shrink-0">{award.year}</span>}
                   </li>
                 ))}
               </ul>

@@ -6,19 +6,16 @@ const timeline = [
   {
     title: "MS in Computer Science",
     subtitle: "University at Buffalo",
-    period: "2024 - 2025",
     description: "AI/ML specialization with focus on multimodal systems",
   },
   {
     title: "5+ Years Industry",
     subtitle: "UnitedHealth · Deloitte · KPMG",
-    period: "2021 - 2024",
     description: "Backend, Platform, and Data Engineering",
   },
   {
     title: "AI Engineering",
     subtitle: "University at Buffalo",
-    period: "2024 - Present",
     description: "Multi-agent LLM systems, RAG pipelines, and evaluation tooling",
   },
 ]
@@ -67,7 +64,6 @@ export function About() {
             <ul className="border-t border-line">
               {timeline.map((item) => (
                 <li key={item.title} className="border-b border-line py-5 space-y-1.5">
-                  <p className="data text-[10px] uppercase tracking-[0.24em] text-trace">{item.period}</p>
                   <h3 className="display text-xl text-foreground">{item.title}</h3>
                   <p className="text-sm text-dim">{item.subtitle}</p>
                   <p className="text-xs text-dim/80 leading-relaxed">{item.description}</p>
