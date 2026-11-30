@@ -15,9 +15,9 @@ const experiences = [
     company: "Together AI",
     type: "AI Inference Engineering",
     description: [
-      "Created separate model deployment configs for each enterprise customer (replica counts, autoscaling, placement) through infra PRs, including zero-downtime moves of dedicated endpoints between nodes and clusters.",
       "Fine-tuned customer-specific models on Together AI's fine-tuning platform to meet individual enterprise requirements.",
       "Provided on-call support for Together AI's inference platform (serverless and dedicated endpoints), triaging production alerts and customer-reported issues across multiple GPU clusters.",
+      "Managed AI model deployments for multiple enterprise customers, creating separate deployment configs for each (replica counts, autoscaling, placement) through infra PRs, including zero-downtime moves of dedicated endpoints between nodes and clusters.",
       "Investigated latency, error and capacity issues end to end using Prometheus, Grafana, Loki and Kubernetes, and escalated root causes to engineering with clear, evidence-backed reports.",
       "Handled enterprise customer communication.",
       "Built an AI-assisted troubleshooting workflow with Claude Code (subagents, persistent memory, tool integrations) that sped up investigations with a strict verify-before-sending process, and trained the team to run it.",
