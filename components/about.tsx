@@ -18,6 +18,11 @@ const timeline = [
     subtitle: "University at Buffalo",
     description: "Multi-agent LLM systems, RAG pipelines, and evaluation tooling",
   },
+  {
+    title: "Inference Engineering",
+    subtitle: "Together AI",
+    description: "Production LLM inference on GPU clusters, on-call, and customer deployments",
+  },
 ]
 
 export function About() {
@@ -43,8 +48,9 @@ export function About() {
           <div className="lg:col-span-6 space-y-6 max-w-[62ch]">
             <p className="text-base sm:text-lg leading-[1.75] text-foreground text-pretty">
               AI Engineer with 5+ years of experience bridging research prototypes and resilient enterprise
-              infrastructure across healthcare, consulting, and academia. Currently building multi-agent LLM systems at
-              the University at Buffalo, where I completed an MS in Computer Science (AI/ML).
+              infrastructure across healthcare, consulting, and academia. Currently an Inference Engineer at Together AI,
+              supporting production LLM inference across serverless and dedicated GPU endpoints. Previously built
+              multi-agent LLM systems at the University at Buffalo, where I completed an MS in Computer Science (AI/ML).
             </p>
             <p className="text-base sm:text-lg leading-[1.75] text-dim text-pretty">
               At UnitedHealth Group, I architected event-driven microservices and Kafka streaming pipelines processing
@@ -53,7 +59,7 @@ export function About() {
               consecutive clean audits.
             </p>
             <p className="text-base sm:text-lg leading-[1.75] text-dim text-pretty">
-              Today I own the full LLM lifecycle: LangGraph multi-agent orchestration, RAG with FAISS and pgvector,
+              On the AI side, I own the full LLM lifecycle: LangGraph multi-agent orchestration, RAG with FAISS and pgvector,
               LoRA/PEFT fine-tuning on Vertex AI, and automated evaluation with golden sets and LLM-as-judge graders.
               Reliability, measurable outcomes, and clean handoffs are the through-line.
             </p>

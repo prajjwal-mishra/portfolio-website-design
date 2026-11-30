@@ -4,6 +4,20 @@ import { motion } from "framer-motion"
 
 const experiences = [
   {
+    role: "Inference Engineer",
+    company: "Together AI",
+    type: "AI Inference Engineering",
+    description: [
+      "On-call support for Together AI's inference platform (serverless and dedicated endpoints), triaging production alerts and customer-reported issues across multiple GPU clusters.",
+      "Investigate latency, error and capacity issues end to end using Prometheus, Grafana, Loki and Kubernetes, and escalate root causes to engineering with clear, evidence-backed reports.",
+      "Create and update deployment configs for customer-specific models (replica counts, autoscaling, placement) through infra PRs, including zero-downtime moves of dedicated endpoints between nodes and clusters.",
+      "Handle enterprise customer communication in shared Slack channels and Salesforce support tickets, writing concise, accurate incident updates and follow-ups.",
+      "Built an AI-assisted troubleshooting workflow with Claude Code (subagents, persistent memory, tool integrations) that sped up investigations with a strict verify-before-sending process, and trained the team to run it.",
+      "Support billing, refund and account cases, coordinating with finance, sales and engineering on resolutions.",
+    ],
+    highlight: "GPU Inference · Kubernetes · Prometheus · Grafana · Loki · Claude Code",
+  },
+  {
     role: "AI Engineer",
     company: "University at Buffalo",
     type: "AI/GenAI Engineering",

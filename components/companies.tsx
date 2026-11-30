@@ -1,5 +1,9 @@
 const companies = [
   {
+    name: "Together AI",
+    logo: "/together-ai-logo.svg",
+  },
+  {
     name: "UnitedHealth Group",
     logo: "/unitedhealth-group-logo.jpg",
   },
@@ -27,10 +31,10 @@ export function Companies() {
               <p className="section-key">trusted by</p>
               <h2 className="display text-4xl sm:text-5xl md:text-6xl text-foreground">Where I&apos;ve Worked</h2>
             </div>
-            <p className="data text-[11px] uppercase tracking-[0.2em] text-dim pb-2">healthcare · consulting</p>
+            <p className="data text-[11px] uppercase tracking-[0.2em] text-dim pb-2">AI infrastructure · healthcare · consulting</p>
           </div>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-5">
             {companies.map((company) => (
               <div
                 key={company.name}

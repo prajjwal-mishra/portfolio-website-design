@@ -31,7 +31,7 @@ export function Hero() {
             </h1>
 
             <p className="data text-sm sm:text-base text-trace tracking-wide">
-              AI Engineer · Backend &amp; Data · Cloud
+              AI &amp; Inference Engineer · Backend &amp; Data · Cloud
             </p>
 
             <div className="space-y-4 max-w-xl">
