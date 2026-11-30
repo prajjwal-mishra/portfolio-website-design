@@ -123,7 +123,7 @@ export function Hero() {
             </span>
           </div>
           <div className="ml-auto hidden md:flex items-baseline gap-3">
-            <span className="data text-[11px] uppercase tracking-[0.18em] text-dim">New York, US</span>
+            <span className="data text-[11px] uppercase tracking-[0.18em] text-dim">Seattle, WA</span>
           </div>
         </div>
       </div>

@@ -48,7 +48,7 @@ export function Contact() {
             <div className="space-y-4 pt-2">
               <div className="flex items-center gap-3 text-dim">
                 <MapPin className="h-4 w-4 text-signal shrink-0" />
-                <span className="data text-sm">New York, US</span>
+                <span className="data text-sm">Seattle, WA</span>
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="h-4 w-4 text-signal shrink-0" />
