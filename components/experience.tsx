@@ -4,17 +4,24 @@ import { motion } from "framer-motion"
 
 const experiences = [
   {
+    role: "Senior Forward Deployed Engineer",
+    company: "Salesforce",
+    type: "Forward Deployed Engineering",
+    description: [] as string[],
+    highlight: "",
+  },
+  {
     role: "Inference Engineer",
     company: "Together AI",
     type: "AI Inference Engineering",
     description: [
-      "On-call support for Together AI's inference platform (serverless and dedicated endpoints), triaging production alerts and customer-reported issues across multiple GPU clusters.",
-      "Investigate latency, error and capacity issues end to end using Prometheus, Grafana, Loki and Kubernetes, and escalate root causes to engineering with clear, evidence-backed reports.",
+      "Provided on-call support for Together AI's inference platform (serverless and dedicated endpoints), triaging production alerts and customer-reported issues across multiple GPU clusters.",
+      "Investigated latency, error and capacity issues end to end using Prometheus, Grafana, Loki and Kubernetes, and escalated root causes to engineering with clear, evidence-backed reports.",
       "Created separate model deployment configs for each enterprise customer (replica counts, autoscaling, placement) through infra PRs, including zero-downtime moves of dedicated endpoints between nodes and clusters.",
       "Fine-tuned customer-specific models on Together AI's fine-tuning platform to meet individual enterprise requirements.",
-      "Handle enterprise customer communication in shared Slack channels and Salesforce support tickets, writing concise, accurate incident updates and follow-ups.",
+      "Handled enterprise customer communication in shared Slack channels and support tickets, writing concise, accurate incident updates and follow-ups.",
       "Built an AI-assisted troubleshooting workflow with Claude Code (subagents, persistent memory, tool integrations) that sped up investigations with a strict verify-before-sending process, and trained the team to run it.",
-      "Support billing, refund and account cases, coordinating with finance, sales and engineering on resolutions.",
+      "Supported billing, refund and account cases, coordinating with finance, sales and engineering on resolutions.",
     ],
     highlight: "GPU Inference · Kubernetes · Prometheus · Grafana · Loki · Claude Code",
   },
@@ -128,6 +135,7 @@ export function Experience() {
                     <span className="data text-sm text-dim">@ {exp.company}</span>
                   </div>
 
+                  {exp.description.length > 0 && (
                   <ul className="space-y-2.5 max-w-3xl">
                     {exp.description.map((item, itemIndex) => (
                       <li key={itemIndex} className="flex gap-3 text-sm sm:text-[15px] leading-relaxed text-dim">
@@ -138,8 +146,9 @@ export function Experience() {
                       </li>
                     ))}
                   </ul>
+                  )}
 
-                  <p className="data text-xs text-trace/90 tracking-wide pt-1">{exp.highlight}</p>
+                  {exp.highlight && <p className="data text-xs text-trace/90 tracking-wide pt-1">{exp.highlight}</p>}
                 </div>
               </article>
             ))}

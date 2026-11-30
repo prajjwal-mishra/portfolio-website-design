@@ -23,6 +23,11 @@ const timeline = [
     subtitle: "Together AI",
     description: "Production LLM inference on GPU clusters, on-call, and customer deployments",
   },
+  {
+    title: "Forward Deployed Engineering",
+    subtitle: "Salesforce",
+    description: "Senior Forward Deployed Engineer",
+  },
 ]
 
 export function About() {
@@ -48,9 +53,10 @@ export function About() {
           <div className="lg:col-span-6 space-y-6 max-w-[62ch]">
             <p className="text-base sm:text-lg leading-[1.75] text-foreground text-pretty">
               AI Engineer with 5+ years of experience bridging research prototypes and resilient enterprise
-              infrastructure across healthcare, consulting, and academia. Currently an Inference Engineer at Together AI,
-              supporting production LLM inference across serverless and dedicated GPU endpoints. Previously built
-              multi-agent LLM systems at the University at Buffalo, where I completed an MS in Computer Science (AI/ML).
+              infrastructure across healthcare, consulting, and academia. Currently a Senior Forward Deployed Engineer at Salesforce. Previously an
+              Inference Engineer at Together AI, supporting production LLM inference across serverless and dedicated GPU
+              endpoints, and before that built multi-agent LLM systems at the University at Buffalo, where I completed an
+              MS in Computer Science (AI/ML).
             </p>
             <p className="text-base sm:text-lg leading-[1.75] text-dim text-pretty">
               At UnitedHealth Group, I architected event-driven microservices and Kafka streaming pipelines processing
